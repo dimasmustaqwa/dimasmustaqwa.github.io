@@ -5,38 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="A searchable reference for RF Online item combinations, exchanges, and upgrades."
+      content="About Dimas Mustaqwa, a front-end developer specializing in responsive web experiences."
     />
     <meta name="theme-color" content="#080d16" />
-    <title>Combine, Exchange &amp; Upgrade — RF Online Guide</title>
+    <title>About Me — Dimas Mustaqwa</title>
     <link rel="stylesheet" href="styles.css" />
-    <script src="app.js" defer></script>
   </head>
   <body>
-    <header class="page-header" id="top">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="#top">Guide</a>
-        <span aria-hidden="true">/</span>
-        <span>Combine &amp; upgrade</span>
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top">Dimas Mustaqwa</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About me</a>
+        <!-- <a class="nav-cta" href="/testing-place/">Crafting guide <span aria-hidden="true">↗</span></a> -->
       </nav>
-      <p class="eyebrow">RF ONLINE · CRAFTING GUIDE</p>
-      <h1>Combine, exchange &amp; talic upgrades</h1>
-      <p class="intro">
-        See what you need to make items at the Hero NPC, exchange Talic’s
-        Crystals, and more. Recipe details are kept in a separate data file, so
-        the guide can be updated without changing the page layout.
-      </p>
-      <p class="updated" id="updatedAt" aria-live="polite"></p>
-      <nav class="section-nav" id="sectionNav" aria-label="Guide sections"></nav>
     </header>
 
-    <main id="guideContent" class="guide-content" aria-live="polite">
-      <p class="loading-state">Loading guide data…</p>
+    <main class="profile-layout">
+      <aside class="profile-card" aria-label="Profile">
+        <div class="profile-avatar" aria-hidden="true">DM</div>
+        <h1 id="page-title">Dimas Mustaqwa</h1>
+        <p class="profile-role">Front-End Developer</p>
+        <p class="experience-pill"><span aria-hidden="true">✦</span> 6+ years of experience</p>
+      </aside>
+
+      <div class="profile-content">
+        <section class="about-card" id="about" aria-labelledby="about-title">
+          <p class="eyebrow">PROFILE · ABOUT ME</p>
+          <h2 id="about-title">Professional Summary</h2>
+          <p>
+            Results-driven Front-End Developer with over 6 years of experience
+            specializing in building and maintaining responsive websites and
+            mobile web applications. Expert in transforming complex UX/UI
+            designs into efficient, scalable, and user-friendly code using
+            modern JavaScript frameworks. Proven ability to contribute to
+            multiple projects from concept to deployment in agile environments.
+            Experienced in leveraging AI tools and collaborative platforms to
+            enhance development productivity and team communication.
+          </p>
+        </section>
+
+        <section class="focus-card" aria-labelledby="focus-title">
+          <h2 id="focus-title">Areas of Focus</h2>
+          <ul class="focus-list">
+            <li>Responsive websites</li>
+            <li>Mobile web applications</li>
+            <li>UX/UI design to implementation</li>
+            <li>Modern JavaScript frameworks</li>
+            <li>Agile project delivery</li>
+            <li>AI tools and team collaboration</li>
+          </ul>
+        </section>
+      </div>
+
+        <!-- <a class="guide-card" href="/testing-place/">
+          <span class="guide-icon" aria-hidden="true">✦</span>
+          <span class="guide-copy">
+            <strong>RF Online Crafting Guide</strong>
+            <span>Browse item combinations, exchanges, and upgrades</span>
+          </span>
+          <span class="guide-arrow" aria-hidden="true">↗</span>
+        </a> -->
     </main>
 
-    <footer class="page-footer">
-      Recipe information is a community reference. Confirm fees and outcomes
-      in-game before using valuable items.
+    <footer class="site-footer">
+      <span>Dimas Mustaqwa</span>
+      <!-- <a href="/testing-place/">Visit the crafting guide <span aria-hidden="true">↗</span></a> -->
     </footer>
   </body>
 </html>
