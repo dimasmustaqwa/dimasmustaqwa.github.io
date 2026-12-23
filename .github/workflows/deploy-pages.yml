@@ -21,9 +21,9 @@ jobs:
 
       - name: Prepare Pages artifact
         run: |
-          mkdir -p _site/data
-          cp index.html styles.css app.js _site/
-          cp data/recipes.json _site/data/
+          mkdir -p _site/testing-place
+          cp index.html styles.css _site/
+          cp -R testing-place/. _site/testing-place/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
