@@ -10,11 +10,12 @@ The supplied screenshots do not show the expanded recipes for Stone Master or Me
 
 ## Publish with GitHub Pages
 
-The workflow at [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) deploys both the portfolio and guide after each push to `main`, and supports manual runs from the Actions tab. It also enables GitHub Pages for Actions-based deployment on its first run.
+The workflow at [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) deploys both the portfolio and guide after each push to `main`, and supports manual runs from the Actions tab. GitHub Pages must be enabled once in repository settings; the workflow token cannot create the Pages site.
 
-1. Push the repository to GitHub on the `main` branch.
-2. Open **Actions** and allow the Pages deployment workflow to finish.
-3. Visit the root portfolio or the crafting guide at `https://dimasmustaqwa.github.io/testing-place/`.
+1. Open repository **Settings → Pages**.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Open **Actions** and run **Deploy static site to GitHub Pages** on `main` (or push to `main`).
+4. Visit the root portfolio or the crafting guide at `https://dimasmustaqwa.github.io/testing-place/`.
 
 Both pages use relative assets and do not need a package install, build tool, or server-side runtime.
 
