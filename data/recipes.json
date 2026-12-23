@@ -1,0 +1,126 @@
+{
+  "updatedAt": "2026-12-23",
+  "sections": [
+    {
+      "id": "hero-combination",
+      "navLabel": "Hero NPC combination",
+      "title": "Hero NPC combination",
+      "paragraphs": [
+        "NPCs: Lothan the 3rd (Hero) in Accretia HQ, Bo Hammer (Hero) in Bellato HQ, and Ziz Oadasha (Hero) in Cora HQ. Choose the Combination menu.",
+        "Put in every material. The Dalant fee is paid when you combine, whether the attempt works or not.",
+        "Gear used as a material must have exactly the socket or talic count the recipe asks for.",
+        "You choose the result item. For random results, the recipe should show each chance; a failed roll may consume some materials."
+      ]
+    },
+    {
+      "id": "armor-crafting",
+      "navLabel": "Armor tickets",
+      "title": "Armor recipe example",
+      "description": "A recipe-card example from the supplied screenshot.",
+      "recipes": [
+        {
+          "id": "advanced-prokion-shield",
+          "ingredients": [
+            { "name": "[High] Mineral Crystal", "count": 70, "icon": "💎" },
+            { "name": "Lv.67 D-Class Shield Recipe", "icon": "📘" },
+            { "name": "Iritalrio", "count": 118, "icon": "🪨" },
+            { "name": "Teitalurous", "count": 118, "icon": "🪨" },
+            { "name": "Energy Core", "count": 45, "icon": "🔷" }
+          ],
+          "result": {
+            "name": "Advanced Prokion Shield",
+            "icon": "🛡️",
+            "rarity": "Rare D"
+          },
+          "note": "Lv.67 D-Class Shield Recipe · 2 items use this recipe · always succeeds"
+        }
+      ]
+    },
+    {
+      "id": "npc-exchanges",
+      "navLabel": "Talic & box exchange",
+      "title": "NPC item exchanges",
+      "description": "Known exchange rows transcribed from the screenshots. Fees are shown in Dalant.",
+      "groups": [
+        {
+          "name": "Jewel Master",
+          "location": "Cora HQ",
+          "exchangeCount": 4,
+          "open": true,
+          "exchanges": [
+            {
+              "ingredients": [{ "name": "Desirable Crafted Ore", "icon": "💎" }],
+              "result": { "name": "Master’s Small Gift", "icon": "🎁" },
+              "fee": "10,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Glowing Crafted Ore", "icon": "💎" }],
+              "result": { "name": "Master’s Gift", "icon": "🎁" },
+              "fee": "10,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Sparkling Gem", "icon": "💠" }],
+              "result": { "name": "Master’s Large Gift", "icon": "🎁" },
+              "fee": "10,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Large Empty Box", "count": 50, "icon": "📦" }],
+              "result": { "name": "Master’s Recycling Box", "icon": "🎁" },
+              "fee": "10,000 Dalant",
+              "success": "always succeeds"
+            }
+          ]
+        },
+        {
+          "name": "Stone Master",
+          "location": "Accretia HQ",
+          "exchangeCount": 4,
+          "exchanges": [],
+          "detailsMessage": "The NPC and exchange count are visible in the screenshot, but its recipe rows are collapsed. Add the exchange details to data/recipes.json when available."
+        },
+        {
+          "name": "T-310",
+          "location": "Bellato HQ",
+          "exchangeCount": 4,
+          "open": true,
+          "exchanges": [
+            {
+              "ingredients": [{ "name": "Favan Talic", "count": 3, "icon": "🪄" }],
+              "result": { "name": "Blessed Mysterious Treasure Box [Defense]", "icon": "🎁" },
+              "fee": "50,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Keen Talic", "icon": "🪄" }],
+              "result": { "name": "Mysterious Treasure Box [Offense]", "icon": "🎁" },
+              "fee": "50,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Keen Talic", "count": 3, "icon": "🪄" }],
+              "result": { "name": "Blessed Mysterious Treasure Box [Offense]", "icon": "🎁" },
+              "fee": "50,000 Dalant",
+              "success": "always succeeds"
+            },
+            {
+              "ingredients": [{ "name": "Talic’s Crystal", "icon": "💠" }],
+              "result": { "name": "Novazan’s Ancient Remain", "icon": "📦" },
+              "fee": "10,000 Dalant",
+              "success": "always succeeds"
+            }
+          ]
+        },
+        {
+          "name": "Mether",
+          "location": "Cora HQ",
+          "exchangeCount": 4,
+          "exchanges": [],
+          "detailsMessage": "The NPC and exchange count are visible in the screenshot, but its recipe rows are collapsed. Add the exchange details to data/recipes.json when available."
+        }
+      ]
+    }
+  ]
+}
